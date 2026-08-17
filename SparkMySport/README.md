@@ -26,6 +26,11 @@ Supported SparkMySport's technology and business-development efforts for live sp
 - Troubleshot hardware, software, networking, and livestreaming issues during live operations.
 - Collaborated with event and technology teams to ensure reliable technical performance.
 
+## Deliverables & Documentation
+* [Technology Workflow Diagram](https://github.com/CypherKTS/writeups/blob/main/SparkMySport/SparkMySport-Workflow-Diagram.png)
+* [AWS Hackathon Diagram](https://github.com/CypherKTS/writeups/blob/main/SparkMySport/AWS%20Hackathon%20Diagram.PNG)
+* [Marketing Materials](https://github.com/CypherKTS/writeups/blob/main/SparkMySport/Marketing%20PDF%20Print%20-%20Copy.png)
+
 ## Selected Events
 
 ### One! Athletics — Schaumburg, IL
