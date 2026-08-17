@@ -7,7 +7,7 @@ Supported SparkMySport's technology and business-development efforts for live sp
 
 ## Project & Client Coordination
 
-- Coordinated with event organizers, including **OneAthletics** and the **Islamic Games of North America**, to identify technology needs and present SparkMySport's software and AI solutions.
+- Coordinated with event organizers, including **One! Athletics** and the **Islamic Games of North America**, to identify technology needs and present SparkMySport's software and AI solutions.
 - Supported event planning, technical requirements, equipment deployment, and communication between SparkMySport and event stakeholders.
 - Collaborated with technical and event teams to troubleshoot issues and maintain reliable event operations.
 - Recognized by **SparkMySport Co-Founder Anand Hebbale** for contributions to event operations, client engagement, and promotional efforts.
@@ -28,7 +28,7 @@ Supported SparkMySport's technology and business-development efforts for live sp
 
 ## Selected Events
 
-### OneAthletics — Schaumburg, IL
+### One! Athletics — Schaumburg, IL
 
 - Coordinated with event organizers to identify technology opportunities.
 - Presented SparkMySport software and AI solutions.
