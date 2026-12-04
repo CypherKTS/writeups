@@ -104,3 +104,6 @@ Run them with `sqlite3 university.db < queries.sql`. The literals in the file (s
 * Where the catalog states no minimum grade, any passing grade (`D` or higher) satisfies the prerequisite. The scale has no `D-`. We would confirm this with the instructor.
 * Out-of-department prerequisites (`MATH`, `DATA`, `ECEN`, `INSY`) are stored but can never be satisfied in this CPSC-only prototype.
 * Concurrent enrollment and user login or roles are out of scope.
+
+**Note:**
+Page still in-progress. Video presentation is too large to upload. 
